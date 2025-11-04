@@ -1,0 +1,76 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-color:salmon;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.clock{
+    position: relative;
+     background-color: lightblue;
+     height: 350px;
+     width: 350px;
+     border-radius: 50%;
+     border: 5px solid darkgray;
+     box-shadow: 1px 1px 4px rgb(0,0,0.7);
+
+}
+img{
+    width: 70px;
+     position:absolute;
+     left: 50%;
+     transform: translatex(-50%);
+     top:60px;
+     z-index: 2;
+}
+.numbers div{
+ position:absolute;
+ font-size: 27px;
+ font-weight: bold;
+ color: rgb(34, 47, 58);
+ text-shadow: 1px 1px 4px  rgb(0,0,0.7) ; 
+}
+.twelve{
+    top:6px;
+  left:50%;
+  transform: translateX(-50%);
+}
+.three{
+    top: 50%;
+  right:6px;
+  transform: translateY(-50%);
+}
+.six{
+    
+    bottom:6px;
+    left: 50%;
+
+    transform: translateX(-50%);
+  }
+.nine{
+   left:6px; 
+  top:50%;
+  transform: translateY(-50%);
+}
+.arrows{
+   
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+.arrows::before{
+
+    width: 5px;
+    height: 5px;
+    color: green;
+
+}
+.arrows{
+
+}
+
+

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mobile Screen Effect</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="mobile-screen" id="mobileScreen">
+        <div class="header">
+            <span id="time">00:00</span>
+            <div class="space">
+               
+            </div>
+            <div class="status">
+                <span class="wifi">📶</span> <!-- Wi-Fi symbol -->
+                <span class="battery">🔋</span> <!-- Battery symbol -->
+            </div>
+            
+           
+        </div>
+
+        <div class="content">
+            <div class="icons">
+                <div class="icon" id="home" onclick="handleHomeClick()">🏠</div> <!-- Home -->
+                <div class="icon" onclick="handlesearchClick()">🔍</div> <!-- Search -->
+                <div class="icon" onclick="handleprofileClick()">👤</div> <!-- Profile -->
+                <div class="icon" onclick="handlesettingsClick()">⚙️</div> <!-- Settings -->
+                <div class="icon" onclick="handlefavotareClick()">⭐</div> <!-- Favorite -->
+            </div>
+            <div id="homeMessage" class="message"></div> 
+
+            </div>
+        </div>
+       
+        <div class="footer">
+            <div class="plain">
+
+            </div>
+        </div>
+        <script src="script.js"></script>
+    </div>
+</body>
+</html>
